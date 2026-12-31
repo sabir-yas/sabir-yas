@@ -73,6 +73,16 @@
 
 ## Featured Projects
 
+### [Spectre — Voice-Native Incident Response](https://github.com/sabir-yas/spectre)
+
+`ElevenLabs Agents` · `Python` · `FastAPI` · `React` · `TypeScript` · `WebSockets` · `Azure` · `Terraform`
+
+* Built a voice agent that investigates simulated outages using live telemetry, logs and deployment diffs. Every remediation requires human approval.
+* Designed two incidents with similar symptoms but different fixes. A rollback resolves a deployment regression, while a traffic surge calls for rate limiting.
+* Created **15 evaluation cases** to test diagnosis, tool selection and recovery claims. Verified deterministic replay across **500 simulation runs**.
+
+**[Try the live demo](https://spectre-yaseer.belgiumcentral.cloudapp.azure.com)** · No account or microphone required.
+
 ### [SpatiaScale — Cloud-Native Distributed Query Engine](https://github.com/sabir-yas/spatiascale)
 
 `AWS EKS` · `Amazon S3` · `ElastiCache` · `gRPC` · `Apache Arrow`
